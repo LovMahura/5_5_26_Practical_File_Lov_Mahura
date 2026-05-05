@@ -1,1 +1,1 @@
-# 5_5_26_Practical_File_Lov_Mahura
+# 5_5_26_Lab_Exam_Lov_Mahura
